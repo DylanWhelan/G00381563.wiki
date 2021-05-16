@@ -1,4 +1,3 @@
-Welcome to the G00381563 wiki!
 This shall be the user guide for the app.
 The app is rather simple containing four pages including the home page and credits.
 Once you start the app you should click on the select country button to proceed to the select country page.
